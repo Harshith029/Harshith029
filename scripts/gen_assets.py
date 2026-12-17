@@ -21,15 +21,15 @@ MUTED = "#8b949e"
 BORDER = "#30363d"
 
 NAME = "HARSHITH"
-TAGLINE = "AI ENGINEER  ·  FULL-STACK DEVELOPER"
+TAGLINE = "SOFTWARE ENGINEERING  ·  MAHINDRA UNIVERSITY  ·  2028"
 
 NEOFETCH = [
-    ("Role", "AI Engineer / Full-Stack Developer"),
-    ("Languages", "Python, JavaScript, TypeScript, Java"),
-    ("Focus", "Agent security · LLM tooling · Dev-infra"),
-    ("Building", "safemigrate-lint · Sentinel · faultline"),
-    ("Learning", "Distributed systems, system design"),
-    ("Editor", "VS Code · Neovim"),
+    ("Name", "Pali Krishna Harshith"),
+    ("Education", "B.Tech CSE, Mahindra University · 2024–2028 (expected)"),
+    ("Based in", "Hyderabad, India"),
+    ("Languages", "Python, Java, SQL, JavaScript, HTML, CSS"),
+    ("Focus", "Database tooling · distributed systems · testing"),
+    ("Projects", "safemigrate-lint · KARMA · FAULTLINE"),
     ("Email", "harshith.pali3286@gmail.com"),
     ("Web", "harshith029.github.io/Portfolio-v2"),
 ]
